@@ -185,7 +185,7 @@ namespace TicTacToe
 
             }
 
-            return false;
+            return true;
         }
 
         private void ComputerMove()
